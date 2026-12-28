@@ -1,0 +1,18 @@
+# Kodi Media Center language file
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_pt\n"
+
+msgctxt "#30200"
+msgid "Languages whose TV shows keep the original title"
+msgstr "Línguas cujas séries ficam com o título original"
+
+msgctxt "#30201"
+msgid "Two-letter codes. The TV shows made in any other language get the English title."
+msgstr "Códigos de duas letras. As séries feitas noutra língua ficam com o título em inglês."
+
+msgctxt "#30202"
+msgid "Everything else: the settings of TMDb TV Shows"
+msgstr "Tudo o resto: definições do TMDb TV Shows"
