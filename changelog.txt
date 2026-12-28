@@ -1,1 +1,2 @@
+[B]1.0.1[/B] - The article goes to the end of the title: "Strada, La", "Leopard, The" (The, A, An, La, Le, Les). Symbols in the title are written: a heart is "Heart", a superscript three is "3". TV shows without an English title in TMDb get it from the alternative titles when two countries agree. A show that TMDb does not have no longer gives an error at each start of Kodi.
 [B]1.0.0[/B] - First version.
